@@ -1,0 +1,41 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+2025-08-25 12:43:08,303 - INFO - Health check: OK
+2025-08-25 12:43:08,304 - INFO - Попытка получить данные через API...
+2025-08-25 12:43:08,304 - INFO - API_ENDPOINT не задан — пропуск API-режима.
+2025-08-25 12:43:08,304 - INFO - API не сработало. Переход к парсингу HTML...
+2025-08-25 12:43:08,304 - INFO - Парсинг страницы 1: https://zindi.africa/competitions?page=1
+2025-08-25 12:43:08,761 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=1
+2025-08-25 12:43:08,764 - WARNING - Не найдено ни одной карточки соревнования по известным селекторам.
+2025-08-25 12:43:08,764 - INFO - Найдено 0 соревнований на странице 1.
+2025-08-25 12:43:10,764 - INFO - Парсинг страницы 2: https://zindi.africa/competitions?page=2
+2025-08-25 12:43:11,007 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=2
+2025-08-25 12:43:11,009 - WARNING - Не найдено ни одной карточки соревнования по известным селекторам.
+2025-08-25 12:43:11,009 - INFO - Найдено 0 соревнований на странице 2.
+2025-08-25 12:43:15,010 - INFO - Парсинг страницы 3: https://zindi.africa/competitions?page=3
+2025-08-25 12:43:15,237 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=3
+2025-08-25 12:43:15,239 - WARNING - Не найдено ни одной карточки соревнования по известным селекторам.
+2025-08-25 12:43:15,239 - INFO - Найдено 0 соревнований на странице 3.
+2025-08-25 12:43:16,240 - INFO - Парсинг страницы 4: https://zindi.africa/competitions?page=4
+2025-08-25 12:43:16,450 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=4
+2025-08-25 12:43:16,453 - WARNING - Не найдено ни одной карточки соревнования по известным селекторам.
+2025-08-25 12:43:16,453 - INFO - Найдено 0 соревнований на странице 4.
+2025-08-25 12:43:18,453 - INFO - Парсинг страницы 5: https://zindi.africa/competitions?page=5
+2025-08-25 12:43:18,637 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=5
+2025-08-25 12:43:18,639 - WARNING - Не найдено ни одной карточки соревнования по известным селекторам.
+2025-08-25 12:43:18,639 - INFO - Найдено 0 соревнований на странице 5.
+2025-08-25 12:43:29,733 - WARNING - Ни одного соревнования не найдено.
+2025-08-25 12:43:29,733 - INFO - Статистика сохранена в './additional/crawl_stats.txt'

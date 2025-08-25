@@ -1,0 +1,73 @@
+# config.yaml
+
+database:
+  host: 172.29.159.92
+  port: 5432
+  name: run_prompt_db
+  user: postgres
+  password: G2320hdbl
+
+llm:
+  "Deepseek China":
+    api_key: "sk-AEq_f-GecHeiKIm_Sgd0HA"
+    base_url: "https://hubai.loe.gg/v1"
+    model_name: "deepseek-chat"
+    interface: "OpenAI"
+
+  "GPT4o China (US gate)":
+    api_key: "sk-oddqnbvvtiIqXpYufTc7XA"
+    base_url: "https://hubai.loe.gg/v1"
+    model_name: "gpt-4o-fallback"
+    interface: "OpenAI"
+
+  "Proxy Deepseek":
+    api_key: "sk-2e8pUANKk7FfTQ9nhLzcpSThBOjLMez6"
+    base_url: "https://api.proxyapi.ru/deepseek"
+    model_name: "deepseek-chat"
+    interface: "OpenAI"
+
+  "AI Tunnel Deepseek":
+    api_key: "sk-aitunnel-fNkRqnAFlSftNo1cZghylFWzrP6t4R2Q"
+    base_url: "https://api.aitunnel.ru/v1/"
+    model_name: "deepseek-chat"
+    interface: "OpenAI"
+
+  "AI Tunnel gpt-4o":
+    api_key: "sk-aitunnel-fNkRqnAFlSftNo1cZghylFWzrP6t4R2Q"
+    base_url: "https://api.aitunnel.ru/v1/"
+    model_name: "gpt-4o"
+    interface: "OpenAI"
+
+  "GigaChat":
+    api_key: "NWVhNzVmNDktNjM0YS00Mjc3LWJjMzMtYTM1MDU0YjExNjFiOmVmNWUzM2I2LWYyZDQtNGNiZS04MDY0LWUxOTEzZDgwOGY3NA=="
+    base_url: "https://gigachat.devices.sberbank.ru/api/v1"
+    model_name: "GigaChat"
+    interface: "GigaChat"
+
+  "Local QWEN":
+    api_key: "no key"
+    base_url: "https://hubai.loe.gg/v1"
+    model_name: "local-llm"
+    interface: "requests"
+
+  "AMD Deepseek":
+    api_key: "sk-ede17a0facfe4d02b1aba39e65427761"
+    base_url: "https://llama.sndi.my/api/chat/completions"
+    model_name: "./DeepSeek-R1-UD-Q2_K_XL.gguf"
+    interface: "httpx"
+
+  "AMD google/gemma-3":
+    api_key: "sk-ede17a0facfe4d02b1aba39e65427761"
+    base_url: "https://llama.sndi.my/api/chat/completions"
+    model_name: "google/gemma-3-27b-it"
+    interface: "httpx"
+
+  "AMD QWEN":
+    api_key: "sk-ede17a0facfe4d02b1aba39e65427761"
+    base_url: "https://llama.sndi.my/api/chat/completions"
+    model_name: "Qwen3-235B-A22B-Instruct../model/Qwen3"
+    interface: "httpx"
+
+app:
+  secret_key: "ваш_секретный_ключ"
+  upload_folder: "conversations"

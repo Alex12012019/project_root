@@ -1,0 +1,180 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+2025-08-25 12:51:29,299 - INFO - Health check: OK
+2025-08-25 12:51:29,299 - INFO - Попытка получить данные через API...
+2025-08-25 12:51:29,299 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=1&limit=50
+2025-08-25 12:51:31,652 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=1&limit=50
+2025-08-25 12:51:31,654 - INFO - Получено 10 соревнований через API (страница 1)
+2025-08-25 12:51:31,654 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=2&limit=50
+2025-08-25 12:51:32,586 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=2&limit=50
+2025-08-25 12:51:32,589 - INFO - Получено 10 соревнований через API (страница 2)
+2025-08-25 12:51:32,589 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=3&limit=50
+2025-08-25 12:51:33,575 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=3&limit=50
+2025-08-25 12:51:33,578 - INFO - Получено 10 соревнований через API (страница 3)
+2025-08-25 12:51:33,578 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=4&limit=50
+2025-08-25 12:51:34,640 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=4&limit=50
+2025-08-25 12:51:34,642 - INFO - Получено 10 соревнований через API (страница 4)
+2025-08-25 12:51:34,642 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=5&limit=50
+2025-08-25 12:51:36,020 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=5&limit=50
+2025-08-25 12:51:36,022 - INFO - Получено 10 соревнований через API (страница 5)
+2025-08-25 12:51:36,023 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=6&limit=50
+2025-08-25 12:51:37,098 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=6&limit=50
+2025-08-25 12:51:37,100 - INFO - Получено 10 соревнований через API (страница 6)
+2025-08-25 12:51:37,100 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=7&limit=50
+2025-08-25 12:51:38,071 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=7&limit=50
+2025-08-25 12:51:38,073 - INFO - Получено 10 соревнований через API (страница 7)
+2025-08-25 12:51:38,073 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=8&limit=50
+2025-08-25 12:51:39,061 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=8&limit=50
+2025-08-25 12:51:39,063 - INFO - Получено 10 соревнований через API (страница 8)
+2025-08-25 12:51:39,063 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=9&limit=50
+2025-08-25 12:51:40,364 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=9&limit=50
+2025-08-25 12:51:40,366 - INFO - Получено 10 соревнований через API (страница 9)
+2025-08-25 12:51:40,366 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=10&limit=50
+2025-08-25 12:51:41,252 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=10&limit=50
+2025-08-25 12:51:41,266 - INFO - Получено 10 соревнований через API (страница 10)
+2025-08-25 12:51:41,267 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=11&limit=50
+2025-08-25 12:51:42,287 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=11&limit=50
+2025-08-25 12:51:42,290 - INFO - Получено 10 соревнований через API (страница 11)
+2025-08-25 12:51:42,290 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=12&limit=50
+2025-08-25 12:51:43,325 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=12&limit=50
+2025-08-25 12:51:43,327 - INFO - Получено 10 соревнований через API (страница 12)
+2025-08-25 12:51:43,327 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=13&limit=50
+2025-08-25 12:51:44,204 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=13&limit=50
+2025-08-25 12:51:44,207 - INFO - Получено 10 соревнований через API (страница 13)
+2025-08-25 12:51:44,207 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=14&limit=50
+2025-08-25 12:51:45,474 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=14&limit=50
+2025-08-25 12:51:45,477 - INFO - Получено 10 соревнований через API (страница 14)
+2025-08-25 12:51:45,477 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=15&limit=50
+2025-08-25 12:51:46,423 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=15&limit=50
+2025-08-25 12:51:46,425 - INFO - Получено 10 соревнований через API (страница 15)
+2025-08-25 12:51:46,425 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=16&limit=50
+2025-08-25 12:51:47,371 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=16&limit=50
+2025-08-25 12:51:47,373 - INFO - Получено 10 соревнований через API (страница 16)
+2025-08-25 12:51:47,374 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=17&limit=50
+2025-08-25 12:51:48,368 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=17&limit=50
+2025-08-25 12:51:48,371 - INFO - Получено 10 соревнований через API (страница 17)
+2025-08-25 12:51:48,371 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=18&limit=50
+2025-08-25 12:51:49,260 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=18&limit=50
+2025-08-25 12:51:49,262 - INFO - Получено 10 соревнований через API (страница 18)
+2025-08-25 12:51:49,263 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=19&limit=50
+2025-08-25 12:51:51,183 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=19&limit=50
+2025-08-25 12:51:51,185 - INFO - Получено 10 соревнований через API (страница 19)
+2025-08-25 12:51:51,185 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=20&limit=50
+2025-08-25 12:51:53,342 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=20&limit=50
+2025-08-25 12:51:53,344 - INFO - Получено 10 соревнований через API (страница 20)
+2025-08-25 12:51:53,345 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=21&limit=50
+2025-08-25 12:51:54,206 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=21&limit=50
+2025-08-25 12:51:54,209 - INFO - Получено 10 соревнований через API (страница 21)
+2025-08-25 12:51:54,209 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=22&limit=50
+2025-08-25 12:51:54,935 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=22&limit=50
+2025-08-25 12:51:54,937 - INFO - Получено 10 соревнований через API (страница 22)
+2025-08-25 12:51:54,937 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=23&limit=50
+2025-08-25 12:51:55,752 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=23&limit=50
+2025-08-25 12:51:55,754 - INFO - Получено 10 соревнований через API (страница 23)
+2025-08-25 12:51:55,754 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=24&limit=50
+2025-08-25 12:51:56,624 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=24&limit=50
+2025-08-25 12:51:56,627 - INFO - Получено 10 соревнований через API (страница 24)
+2025-08-25 12:51:56,627 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=25&limit=50
+2025-08-25 12:51:57,433 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=25&limit=50
+2025-08-25 12:51:57,436 - INFO - Получено 10 соревнований через API (страница 25)
+2025-08-25 12:51:57,436 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=26&limit=50
+2025-08-25 12:51:58,505 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=26&limit=50
+2025-08-25 12:51:58,508 - INFO - Получено 10 соревнований через API (страница 26)
+2025-08-25 12:51:58,508 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=27&limit=50
+2025-08-25 12:51:59,395 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=27&limit=50
+2025-08-25 12:51:59,397 - INFO - Получено 10 соревнований через API (страница 27)
+2025-08-25 12:51:59,397 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=28&limit=50
+2025-08-25 12:52:00,198 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=28&limit=50
+2025-08-25 12:52:00,200 - INFO - Получено 10 соревнований через API (страница 28)
+2025-08-25 12:52:00,201 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=29&limit=50
+2025-08-25 12:52:01,165 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=29&limit=50
+2025-08-25 12:52:01,168 - INFO - Получено 10 соревнований через API (страница 29)
+2025-08-25 12:52:01,168 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=30&limit=50
+2025-08-25 12:52:01,923 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=30&limit=50
+2025-08-25 12:52:02,102 - INFO - Получено 10 соревнований через API (страница 30)
+2025-08-25 12:52:02,102 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=31&limit=50
+2025-08-25 12:52:02,764 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=31&limit=50
+2025-08-25 12:52:02,766 - INFO - Получено 10 соревнований через API (страница 31)
+2025-08-25 12:52:02,766 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=32&limit=50
+2025-08-25 12:52:03,520 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=32&limit=50
+2025-08-25 12:52:03,522 - INFO - Получено 10 соревнований через API (страница 32)
+2025-08-25 12:52:03,522 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=33&limit=50
+2025-08-25 12:52:04,419 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=33&limit=50
+2025-08-25 12:52:04,421 - INFO - Получено 10 соревнований через API (страница 33)
+2025-08-25 12:52:04,421 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=34&limit=50
+2025-08-25 12:52:05,247 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=34&limit=50
+2025-08-25 12:52:05,249 - INFO - Получено 10 соревнований через API (страница 34)
+2025-08-25 12:52:05,249 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=35&limit=50
+2025-08-25 12:52:06,088 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=35&limit=50
+2025-08-25 12:52:06,091 - INFO - Получено 10 соревнований через API (страница 35)
+2025-08-25 12:52:06,091 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=36&limit=50
+2025-08-25 12:52:07,036 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=36&limit=50
+2025-08-25 12:52:07,039 - INFO - Получено 10 соревнований через API (страница 36)
+2025-08-25 12:52:07,039 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=37&limit=50
+2025-08-25 12:52:07,893 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=37&limit=50
+2025-08-25 12:52:07,895 - INFO - Получено 10 соревнований через API (страница 37)
+2025-08-25 12:52:07,896 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=38&limit=50
+2025-08-25 12:52:08,481 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=38&limit=50
+2025-08-25 12:52:08,483 - INFO - Получено 10 соревнований через API (страница 38)
+2025-08-25 12:52:08,483 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=39&limit=50
+2025-08-25 12:52:09,161 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=39&limit=50
+2025-08-25 12:52:09,163 - INFO - Получено 10 соревнований через API (страница 39)
+2025-08-25 12:52:09,163 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=40&limit=50
+2025-08-25 12:52:09,766 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=40&limit=50
+2025-08-25 12:52:09,767 - INFO - Получено 10 соревнований через API (страница 40)
+2025-08-25 12:52:09,767 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=41&limit=50
+2025-08-25 12:52:10,205 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=41&limit=50
+2025-08-25 12:52:10,207 - INFO - Получено 10 соревнований через API (страница 41)
+2025-08-25 12:52:10,207 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=42&limit=50
+2025-08-25 12:52:10,668 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=42&limit=50
+2025-08-25 12:52:10,670 - INFO - Получено 10 соревнований через API (страница 42)
+2025-08-25 12:52:10,670 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=43&limit=50
+2025-08-25 12:52:10,880 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=43&limit=50
+2025-08-25 12:52:10,881 - INFO - Получено 2 соревнований через API (страница 43)
+2025-08-25 12:52:10,881 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=44&limit=50
+2025-08-25 12:52:10,979 - WARNING - HTML слишком короткий — возможно, блокировка или ошибка.
+2025-08-25 12:52:10,979 - WARNING - Страница заблокирована. Переключение на Playwright.
+2025-08-25 12:52:10,979 - INFO - Загрузка через Playwright: https://api.zindi.africa/v1/competitions?page=44&limit=50
+2025-08-25 12:52:11,208 - ERROR - Ошибка Playwright: BrowserType.launch: 
+╔══════════════════════════════════════════════════════╗
+║ Host system is missing dependencies to run browsers. ║
+║ Please install them with the following command:      ║
+║                                                      ║
+║     playwright install-deps                          ║
+║                                                      ║
+║ Alternatively, use apt:                              ║
+║     apt-get install libglib2.0-0\                    ║
+║         libnspr4\                                    ║
+║         libnss3\                                     ║
+║         libdbus-1-3\                                 ║
+║         libatk1.0-0\                                 ║
+║         libatk-bridge2.0-0\                          ║
+║         libatspi2.0-0\                               ║
+║         libxcomposite1\                              ║
+║         libxdamage1\                                 ║
+║         libxfixes3\                                  ║
+║         libxrandr2\                                  ║
+║         libgbm1\                                     ║
+║         libxkbcommon0\                               ║
+║         libasound2                                   ║
+║                                                      ║
+║ <3 Playwright Team                                   ║
+╚══════════════════════════════════════════════════════╝
+2025-08-25 12:52:11,208 - WARNING - API не ответил на странице 44
+2025-08-25 12:52:11,208 - INFO - Успешно получено 422 соревнований через API.
+2025-08-25 12:52:11,211 - INFO - Удалено дубликатов: 17
+2025-08-25 12:52:11,213 - INFO - Сохранено 405 записей в './output/zindi_africa.csv'
+2025-08-25 12:52:11,213 - INFO - Статистика сохранена в './additional/crawl_stats.txt'

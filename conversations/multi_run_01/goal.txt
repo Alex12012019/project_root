@@ -1,0 +1,23 @@
+GOAL:
+Predict whether passengers survived the Titanic shipwreck based on passenger data such as name, age, gender, socio-economic class, etc.
+
+CONSTRAINTS:
+- Submission must be a CSV file with exactly 418 entries plus a header row.
+- Only two columns are allowed: 'PassengerId' and 'Survived'.
+- Survived values must be binary: 1 for survived, 0 for deceased.
+- Maximum of 10 submissions per day allowed.
+- Teams without submissions in the last two months will be removed from the leaderboard.
+
+DATASETS:
+Train: train.csv
+Test: test.csv
+Sample Submission: gender_submission.csv
+
+EVALUATION:
+Accuracy - the percentage of passengers whose survival is correctly predicted.
+
+DEADLINES:
+The competition runs indefinitely with a rolling two-month leaderboard window; no final deadline.
+
+NOTES:
+This is a 'Getting Started' competition intended for beginners. It has no cash prize and is meant to help users learn ML basics and get familiar with the Kaggle platform. Kaggle Notebooks can be used for free with GPU support. Help is available via the discussion forum rather than direct support.

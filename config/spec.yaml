@@ -1,0 +1,5 @@
+pipeline_order:
+- single_module
+modules:
+- name: single_module
+  description: Модуль для сбора данных о соревнованиях с сайта zindi.africa

@@ -1,0 +1,91 @@
+strategies:
+  - name: generate_module
+    description: Генерация нового модуля на основе цели
+    agent: CodeAgent
+    model: gpt-4o
+    inputs: ["goal.txt"]
+    outputs: ["*.py"]
+    tags: [generation, code]
+  
+  - name: refactor_module
+    description: Рефакторинг существующего модуля
+    agent: RefactorAgent
+    model: gpt-4o
+    inputs: ["*.py"]
+    outputs: ["*.py"]
+    tags: [refactor, quality]
+
+  - name: write_tests
+    description: Автоматическая генерация тестов
+    agent: TestAgent
+    model: gpt-4o
+    inputs: ["*.py"]
+    outputs: ["test_*.py"]
+    tags: [test, coverage]
+
+  - name: generate_docs
+    description: Генерация документации по коду
+    agent: DocAgent
+    model: gpt-4o
+    inputs: ["*.py"]
+    outputs: ["README.md", "*.md"]
+    tags: [documentation]
+
+  - name: review_code
+    description: Code Review и оценка качества
+    agent: ReviewAgent
+    model: gpt-4o
+    inputs: ["*.py"]
+    outputs: ["review.md"]
+    tags: [review]
+
+  - name: goal_to_spec
+    description: Преобразует goal.txt в YAML-описание модулей (spec.yaml) и, если нужно, генерирует Python-скрипт
+    agent: GoalToSpecAgent
+    model: gpt-4o
+    inputs: ["goal.txt"]
+    outputs: ["spec.yaml", "example_single.py (опционально)", "full_reply.txt"]
+    tags: [specification, generation, planning]
+  
+  - name: module_generate
+    description: Генерация нового Python-модуля по спецификации
+    agent: ModuleGenerationAgent
+    model: gpt-4o
+    inputs: ["spec.yaml", "site_tree.json"]
+    outputs: ["generated_v2/run_<module>.py"]
+    tags: [codegen, logic, llm]
+
+  - name: module_fix
+    description: Исправление модуля на основе ошибки
+    agent: ModuleFixAgent
+    model: gpt-4o
+    inputs: ["generated_v2/run_<module>.py", "error_context"]
+    outputs: ["patched run_<module>.py"]
+    tags: [refactor, error-fix, llm]
+
+  - name: pipeline_generate
+    agent: PipelineGenerationAgent
+    description: Генерация кода всех модулей из спецификации
+
+  - name: auto_fix
+    agent: auto_dev_agent.AutoDevAgent
+    description: Автоматическая отладка и перегенерация модуля с помощью Docker и LLM
+    entry: run
+    context:
+      module_name: "example_module"
+      done_modules: []
+      pipeline_name_and_path: "workspace/pipeline.py"
+      dockerfile_path: "workspace/Dockerfile"
+      fixlog_dir: "FixLog"
+
+  - name: strategies
+    agent: StrategyRunner
+    model: gpt-4o
+    description: Стратег что ли
+
+  - name: auto_dev
+    agent: AutoDevAgent
+    model: gpt-4o
+    description: Автоотладчик
+
+  

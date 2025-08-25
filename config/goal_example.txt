@@ -1,0 +1,67 @@
+**Цель:** Построить мульти-модульный пайплайн для анализа новостей с главной страницы сайта [ixbt.com](https://www.ixbt.com).
+
+**Требования к путям:**
+
+* Все пути (`input_path`, `output_path`) должны указываться через переменную окружения `${DATA_DIR}`, где `${DATA_DIR}` — это внешний volume, смонтированный в контейнер (например, `/workspace/data`).
+* Если у модуля нет входных данных, **не указывать** ключ `input_path` в `spec.yaml`.
+* Если у модуля нет выходных данных, **не указывать** ключ `output_path`.
+* Для временных данных использовать `${DATA_DIR}/raw`, `${DATA_DIR}/processed`, `${DATA_DIR}/analysis`, `${DATA_DIR}/reports`.
+* Итоговый файл сохранять в `${DATA_DIR}/output/annotated_news.csv`.
+
+---
+
+**Модули:**
+
+1. **scraping\_news**
+
+   * Назначение: Скрапинг новостей с первой страницы сайта [https://www.ixbt.com](https://www.ixbt.com).
+   * Данные:
+
+     * Время публикации (в формате ЧЧ:ММ или ISO 8601)
+     * Заголовок статьи
+     * Краткое содержание (первые 2–3 предложения или анонс под заголовком)
+   * Ограничения: Новости только из раздела «Новости» на главной странице. Не переходить по внутренним ссылкам. Уважать `robots.txt`. Задержка между запросами ≥ 1 секунды.
+   * `output_path`: `${DATA_DIR}/raw/raw_news.json`
+
+2. **preprocessing\_text**
+
+   * Назначение: Очистка и предобработка текстов.
+   * Операции:
+
+     * Удаление HTML-тегов, лишних пробелов и спецсимволов
+     * Приведение текста к UTF-8
+     * Токенизация и лемматизация заголовков и кратких описаний (pymorphy2)
+   * `input_path`: `${DATA_DIR}/raw/raw_news.json`
+   * `output_path`: `${DATA_DIR}/processed/processed_news.json`
+
+3. **sentiment\_classification**
+
+   * Назначение: Классификация тональности новостей.
+   * Метод: Русскоязычная BERT-модель (например, DeepPavlov/rubert-base-cased-sentiment).
+   * Анализ по объединённому тексту: `title + summary`.
+   * `input_path`: `${DATA_DIR}/processed/processed_news.json`
+   * `output_path`: `${DATA_DIR}/analysis/sentiment_results.json`
+
+4. **visualization\_sentiment**
+
+   * Назначение: Визуализация распределения тональности.
+   * Метод: Круговая диаграмма (matplotlib), с поддержкой кириллицы.
+   * `input_path`: `${DATA_DIR}/analysis/sentiment_results.json`
+   * `output_path`: `${DATA_DIR}/reports/sentiment_pie_chart.png`
+
+5. **save\_to\_csv**
+
+   * Назначение: Финальное сохранение данных в CSV.
+   * Поля: `time`, `title`, `summary`, `sentiment`, `sentiment_score`.
+   * Кодировка UTF-8, разделитель `,`.
+   * `input_path`: `${DATA_DIR}/analysis/sentiment_results.json`
+   * `output_path`: `${DATA_DIR}/output/annotated_news.csv`
+
+---
+
+**Дополнительно:**
+
+* Использовать: `requests`, `BeautifulSoup`, `pandas`, `transformers`, `scikit-learn`, `matplotlib`, `pymorphy2`.
+* Корректная обработка кириллицы.
+* Все модули должны формировать и обрабатывать пути через `${DATA_DIR}`, а не абсолютные значения.
+

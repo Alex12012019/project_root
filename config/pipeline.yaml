@@ -1,0 +1,37 @@
+modules:
+  site_crawler:
+    description: "Обходит сайт, строит дерево ссылок"
+    path: "modules/site_crawler.py"
+    input: ["goal.txt"]
+    output: ["site_tree.json"]
+
+  link_filter:
+    description: "Фильтрует ссылки с помощью LLM"
+    path: "modules/link_filter.py"
+    input: ["site_tree.json"]
+    output: ["filtered_links.json"]
+
+  text_downloader:
+    description: "Скачивает текст со страниц"
+    path: "modules/text_downloader.py"
+    input: ["filtered_links.json"]
+    output: ["pages_raw.txt"]
+
+  rag_analyzer:
+    description: "Анализирует страницы и генерирует текст с помощью RAG"
+    path: "modules/rag_analyzer.py"
+    input: ["pages_raw.txt"]
+    output: ["final_text.txt"]
+
+pipeline:
+  - step: crawl_site
+    module: site_crawler
+
+  - step: filter_links
+    module: link_filter
+
+  - step: download_content
+    module: text_downloader
+
+  - step: analyze_and_generate
+    module: rag_analyzer

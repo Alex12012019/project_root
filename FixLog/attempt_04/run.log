@@ -1,0 +1,36 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+2025-08-25 12:47:00,974 - INFO - Health check: OK
+2025-08-25 12:47:00,974 - INFO - Попытка получить данные через API...
+2025-08-25 12:47:00,974 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=1&limit=50
+2025-08-25 12:47:02,209 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=1&limit=50
+2025-08-25 12:47:02,212 - INFO - Получено 10 соревнований через API (страница 1)
+2025-08-25 12:47:02,212 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=2&limit=50
+2025-08-25 12:47:03,036 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=2&limit=50
+2025-08-25 12:47:03,039 - INFO - Получено 10 соревнований через API (страница 2)
+2025-08-25 12:47:03,039 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=3&limit=50
+2025-08-25 12:47:03,997 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=3&limit=50
+2025-08-25 12:47:03,999 - INFO - Получено 10 соревнований через API (страница 3)
+2025-08-25 12:47:03,999 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=4&limit=50
+2025-08-25 12:47:05,051 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=4&limit=50
+2025-08-25 12:47:05,053 - INFO - Получено 10 соревнований через API (страница 4)
+2025-08-25 12:47:05,053 - INFO - Запрос к API: https://api.zindi.africa/v1/competitions?page=5&limit=50
+2025-08-25 12:47:06,040 - INFO - Успешно загружена страница: https://api.zindi.africa/v1/competitions?page=5&limit=50
+2025-08-25 12:47:06,042 - INFO - Получено 10 соревнований через API (страница 5)
+2025-08-25 12:47:06,042 - INFO - Успешно получено 50 соревнований через API.
+2025-08-25 12:47:06,044 - INFO - Удалено дубликатов: 0
+2025-08-25 12:47:06,045 - INFO - Сохранено 50 записей в './output/zindi_africa.csv'
+2025-08-25 12:47:06,045 - INFO - Статистика сохранена в './additional/crawl_stats.txt'

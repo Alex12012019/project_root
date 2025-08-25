@@ -1,0 +1,32 @@
+
+==========
+== CUDA ==
+==========
+
+CUDA Version 12.4.1
+
+Container image Copyright (c) 2016-2023, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This container image and its contents are governed by the NVIDIA Deep Learning Container License.
+By pulling and using the container, you accept the terms and conditions of this license:
+https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license
+
+A copy of this license is made available in this container at /NGC-DL-CONTAINER-LICENSE for your convenience.
+
+2025-08-25 12:37:44,670 - INFO - Парсинг страницы 1: https://zindi.africa/competitions?page=1
+2025-08-25 12:37:45,155 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=1
+2025-08-25 12:37:45,169 - INFO - Найдено 0 соревнований на странице 1.
+2025-08-25 12:37:46,170 - INFO - Парсинг страницы 2: https://zindi.africa/competitions?page=2
+2025-08-25 12:37:50,541 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=2
+2025-08-25 12:37:50,546 - INFO - Найдено 0 соревнований на странице 2.
+2025-08-25 12:37:51,547 - INFO - Парсинг страницы 3: https://zindi.africa/competitions?page=3
+2025-08-25 12:37:51,914 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=3
+2025-08-25 12:37:51,920 - INFO - Найдено 0 соревнований на странице 3.
+2025-08-25 12:37:52,921 - INFO - Парсинг страницы 4: https://zindi.africa/competitions?page=4
+2025-08-25 12:37:57,325 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=4
+2025-08-25 12:37:57,331 - INFO - Найдено 0 соревнований на странице 4.
+2025-08-25 12:37:58,332 - INFO - Парсинг страницы 5: https://zindi.africa/competitions?page=5
+2025-08-25 12:37:58,767 - INFO - Успешно загружена страница: https://zindi.africa/competitions?page=5
+2025-08-25 12:37:58,769 - INFO - Найдено 0 соревнований на странице 5.
+2025-08-25 12:37:59,770 - WARNING - Ни одного соревнования не найдено.
+2025-08-25 12:37:59,771 - INFO - Статистика сохранена в './additional/crawl_stats.txt'

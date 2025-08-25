@@ -1,0 +1,18 @@
+
+services:
+  faiss:
+    build: .
+    image: autofix-module
+    working_dir: /workspace
+    volumes:
+      - /home/alex/tmp:/workspace
+    environment:
+      - DATA_DIR=/workspace
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+        

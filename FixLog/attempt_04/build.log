@@ -1,0 +1,109 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 515B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 370B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/nvidia/cuda:12.4.1-runtime-ubuntu22.04
+#3 DONE 0.6s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/nvidia/cuda:12.4.1-runtime-ubuntu22.04@sha256:517da2300c184c9999ec203c2665244bdebd3578d12fcc7065e83667932643d9
+#5 DONE 0.0s
+
+#6 [2/6] RUN apt-get update && apt-get install -y     python3 python3-pip build-essential wget git     && apt-get clean
+#6 CACHED
+
+#7 [3/6] WORKDIR /app
+#7 CACHED
+
+#8 [4/6] RUN pip3 install --upgrade pip
+#8 CACHED
+
+#9 [internal] load build context
+#9 transferring context: 19.89kB done
+#9 DONE 0.0s
+
+#10 [5/6] RUN pip3 install requests beautifulsoup4 pandas lxml playwright
+#10 0.848 Collecting requests
+#10 1.121   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+#10 1.243 Collecting beautifulsoup4
+#10 1.319   Downloading beautifulsoup4-4.13.5-py3-none-any.whl.metadata (3.8 kB)
+#10 1.633 Collecting pandas
+#10 1.711   Downloading pandas-2.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (91 kB)
+#10 2.102 Collecting lxml
+#10 2.174   Downloading lxml-6.0.1-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#10 2.289 Collecting playwright
+#10 2.363   Downloading playwright-1.54.0-py3-none-manylinux1_x86_64.whl.metadata (3.5 kB)
+#10 2.515 Collecting charset_normalizer<4,>=2 (from requests)
+#10 2.589   Downloading charset_normalizer-3.4.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (36 kB)
+#10 2.698 Collecting idna<4,>=2.5 (from requests)
+#10 2.771   Downloading idna-3.10-py3-none-any.whl.metadata (10 kB)
+#10 2.899 Collecting urllib3<3,>=1.21.1 (from requests)
+#10 2.970   Downloading urllib3-2.5.0-py3-none-any.whl.metadata (6.5 kB)
+#10 3.068 Collecting certifi>=2017.4.17 (from requests)
+#10 3.139   Downloading certifi-2025.8.3-py3-none-any.whl.metadata (2.4 kB)
+#10 3.245 Collecting soupsieve>1.2 (from beautifulsoup4)
+#10 3.316   Downloading soupsieve-2.7-py3-none-any.whl.metadata (4.6 kB)
+#10 3.415 Collecting typing-extensions>=4.0.0 (from beautifulsoup4)
+#10 3.489   Downloading typing_extensions-4.14.1-py3-none-any.whl.metadata (3.0 kB)
+#10 4.345 Collecting numpy>=1.22.4 (from pandas)
+#10 4.421   Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+#10 4.535 Collecting python-dateutil>=2.8.2 (from pandas)
+#10 4.611   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#10 4.730 Collecting pytz>=2020.1 (from pandas)
+#10 4.804   Downloading pytz-2025.2-py2.py3-none-any.whl.metadata (22 kB)
+#10 4.915 Collecting tzdata>=2022.7 (from pandas)
+#10 4.998   Downloading tzdata-2025.2-py2.py3-none-any.whl.metadata (1.4 kB)
+#10 5.103 Collecting pyee<14,>=13 (from playwright)
+#10 5.177   Downloading pyee-13.0.0-py3-none-any.whl.metadata (2.9 kB)
+#10 5.360 Collecting greenlet<4.0.0,>=3.1.1 (from playwright)
+#10 5.435   Downloading greenlet-3.2.4-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (4.1 kB)
+#10 5.541 Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas)
+#10 5.615   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#10 5.707 Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+#10 5.809 Downloading charset_normalizer-3.4.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (152 kB)
+#10 5.971 Downloading idna-3.10-py3-none-any.whl (70 kB)
+#10 6.062 Downloading urllib3-2.5.0-py3-none-any.whl (129 kB)
+#10 6.161 Downloading beautifulsoup4-4.13.5-py3-none-any.whl (105 kB)
+#10 6.259 Downloading pandas-2.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (12.3 MB)
+#10 7.860    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.3/12.3 MB 7.7 MB/s  0:00:01
+#10 7.938 Downloading lxml-6.0.1-cp310-cp310-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+#10 8.602    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 7.9 MB/s  0:00:00
+#10 8.685 Downloading playwright-1.54.0-py3-none-manylinux1_x86_64.whl (45.9 MB)
+#10 15.48    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45.9/45.9 MB 6.8 MB/s  0:00:06
+#10 15.56 Downloading greenlet-3.2.4-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (584 kB)
+#10 15.65    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 584.4/584.4 kB 5.0 MB/s  0:00:00
+#10 15.72 Downloading pyee-13.0.0-py3-none-any.whl (15 kB)
+#10 15.81 Downloading certifi-2025.8.3-py3-none-any.whl (161 kB)
+#10 15.91 Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+#10 18.19    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 7.3 MB/s  0:00:02
+#10 18.27 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#10 18.38 Downloading pytz-2025.2-py2.py3-none-any.whl (509 kB)
+#10 18.51 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#10 18.60 Downloading soupsieve-2.7-py3-none-any.whl (36 kB)
+#10 18.69 Downloading typing_extensions-4.14.1-py3-none-any.whl (43 kB)
+#10 18.77 Downloading tzdata-2025.2-py2.py3-none-any.whl (347 kB)
+#10 18.95 Installing collected packages: pytz, urllib3, tzdata, typing-extensions, soupsieve, six, numpy, lxml, idna, greenlet, charset_normalizer, certifi, requests, python-dateutil, pyee, beautifulsoup4, playwright, pandas
+#10 23.38 
+#10 23.39 Successfully installed beautifulsoup4-4.13.5 certifi-2025.8.3 charset_normalizer-3.4.3 greenlet-3.2.4 idna-3.10 lxml-6.0.1 numpy-2.2.6 pandas-2.3.2 playwright-1.54.0 pyee-13.0.0 python-dateutil-2.9.0.post0 pytz-2025.2 requests-2.32.5 six-1.17.0 soupsieve-2.7 typing-extensions-4.14.1 tzdata-2025.2 urllib3-2.5.0
+#10 23.39 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 DONE 23.9s
+
+#11 [6/6] COPY pipeline.py .
+#11 DONE 0.1s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 0.9s done
+#12 writing image sha256:b95e2f9603e7567c48a8dc5121429809a1f8424ecde0f13c5d8ba0e3113aa457 done
+#12 naming to docker.io/library/autofix-module 0.0s done
+#12 DONE 1.0s
+
+#13 resolving provenance for metadata file
+#13 DONE 0.0s
